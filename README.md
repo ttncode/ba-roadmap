@@ -55,4 +55,4 @@ Both pages share the same panel ids and `data-step` ids, so a content change on 
 
 ## License
 
-No license file is published yet. Ask the repository owner before reusing the material.
+MIT. See [LICENSE](LICENSE).
